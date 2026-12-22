@@ -1,0 +1,104 @@
+iBoot version: 
+Darwin Image4 Validator Version 4.2.0: Fri Mar  6 21:01:10 PST 2026; root:AppleImage4-158.100.11~3168/AppleImage4/RELEASE_ARM64
+AppleImage4: failed to read nvram property: oblit-inprogress: 2
+AppleImage4: failed to read nvram property: 40A0DDD2-77F8-4392-B4A3-1E7304206516:nonce-seeds: 2
+AppleImage4: nonce manager: error reading seeds: 2
+AppleImage4: nonce manager: unsupported nonce blob: version = 0, length = 0, v0 length = 304
+kern_return_t _initializeAppleMobileFileIntegrity(): cs_enforcement disabled by boot-arg
+AppleCredentialManager: init: called, instance = <ptr>.
+ACMFirstResponderKernelService: init: called, .
+ACMRM-S: init: called, starting PersistentStore service.
+ACMRM-C: init: called, starting AccessoryCache service.
+ACMKernelService: initValueFromBootArgAliasesUInt32: acc-cache size = 16 (default).
+ACMKernelService: initValueFromBootArgAliasesUInt32: acc-cache expiration = 2592000 (default).
+ACMRM: init: called, starting TRM service.
+ACMRM-A: init: called, starting TRM Analytics service.
+ACMKernelService: initValueFromBootArgAliasesUInt32: analytics collection period = 86400 (default).
+ACMKernelService: initValueFromBootArgAliasesUInt32: policy mode timeout = 259200 (default).
+ACMRM-A: notifyStandardModeTimeoutChanged: called, value = 259200 (modified = YES).
+ACMKernelService: initValueFromBootArgAliasesUInt32: (bounded) grace period timeout = 3600 (default).
+ACMRM-A: notifyGracePeriodTimeoutChanged: called, value = 3600 (modified = YES).
+ACMKernelService: initValueFromBootArgAliasesUInt32: enabled = 1 (default).
+ACMRM: _disableBy: [TRM ENABLED=YES] (mask=0, DISABLED BY: Def=NO* BtArg=NO LegHW=NO OSEnv=NO | MngCo=NO DwnOS=NO ChkBd=NO coGSw=NO).
+ACMRM: _disableBy: [TRM ENABLED=YES] (mask=0, DISABLED BY: Def=NO BtArg=NO* LegHW=NO OSEnv=NO | MngCo=NO DwnOS=NO ChkBd=NO coGSw=NO).
+ACMRM: _loadDisabledByOSEnvironment: disabled by OSEnvironment: NO.
+ACMRM: _disableBy: [TRM ENABLED=YES] (mask=0, DISABLED BY: Def=NO BtArg=NO LegHW=NO OSEnv=NO* | MngCo=NO DwnOS=NO ChkBd=NO coGSw=NO).
+ACMRM: _mapAndPublishTRM: set TRM_PolicyTimeout = 259200.
+ACMRM: _mapAndPublishTRM: sending kIOMessageServicePropertyChange(n=1) while DISABLED, TRM: 259200 -/ff 4294967295 -/ff miss=ff (CUR: 259200 -/ff 4294967295 -/ff).
+AppleCredentialManager: init: returning, result = true, instance = <ptr>.
+AppleARMBootPerf: Error: profile handoff region not found (2)
+AppleARMBootPerf: Error: failed to publish profile data (2)
+virtual bool CoreAnalyticsHub::start(IOService *)::114:CoreAnalyticsHub start
+AppleARMBacklight::start: Using new Backlight Architecture 1
+AppleARMBacklight::start: no DBV offset data
+AppleARMBacklight::start: no DBV max data
+AppleARMBacklight::start: _calibratedMaxCurrent=19130
+AppleARMBacklight::start: _calibratedMidCurrent=5740
+AppleARMBacklight::start: mA2Nits2ndOrderCoef=-1
+AppleARMBacklight::start: mA2Nits1stOrderCoef=58
+AppleARMBacklight::start: no mA2Nits0thOrderCoef data, use zero
+AppleARMBacklight::start: nits2mAmps2ndOrderCoef=3328
+AppleARMBacklight::start: nits2mAmps1stOrderCoef=16773
+AppleARMBacklight::start: no nits2mAmps0thOrderCoef data, use zero
+AppleARMBacklight::start: _lMaxProduct=30474240
+AppleARMBacklight::start: _lMidProduct=9175040
+AppleARMBacklight::start: _lMinProduct=380941
+AppleARMBacklight::start: Backlight calibration data 0
+AppleARMBacklight::start: No valid backlight cal data in syscfg.. Use defaults
+AppleARMBacklight::exportCalibration: _lMaxProduct=30474240, _lMidProduct=9175040, _lMinProduct=380941, _lMaxPanel=30474239, _lMidPanel=10147593, _lMinPanel=380834, _milliAmps2NitsScaleFactor=483979
+AppleARMBacklight::start: _minDACLevel=459 _maxDACLevel=1958
+259292.996952 AppleBasebandN61::loadBootArguments: Loaded debug arguments with mask 0x00000001
+Warning: arc4random not implemented
+AppleSSE::start called
+AppleSSE::start returning, result = 1
+AppleSEPKeyStore:319:0: starting (BUILT: Mar  6 2026 21:25:49)
+AppleSEPKeyStore:524:0: _sep_enabled = 1
+AppleCredentialManager: start: called, instance = <ptr>.
+ACMRM: _publishIOResource: AppleUSBRestrictedModeTimeout = 259200.
+AppleCredentialManager: start: initializing power management.
+AppleCredentialManager: start: will join SEPManager's PM tree in getSEPEndpoint().
+AppleCredentialManager: start: registering notifications.
+AppleCredentialManager: start: started, instance = <ptr>.
+AppleCredentialManager: start: returning, result = true, instance = <ptr>.
+AppleInterruptController::start: Num Shared Timestamps == 16
+ApplePMGR: Starting AppleS8000PMGR
+AppleGPIOICController::start: this: <ptr>, _gpioicBaseAddress: <ptr>
+ERROR! start nclk == 0
+AppleSocHot::start _tempSensorSochotDebugHackEnabled
+virtual bool AppleARMLightEmUp::start(IOService *): starting...
+AppleDieTempController::start: 
+AppleDieTempController::setupLegacyControlLoop: Setting up legacy style (single loop) fast die control
+AppleDieTempController::initLoopConfig: Successfully configured 1 loops
+AppleDieTempController::handleBootArgs: In handleBootArgs routine
+AppleDieTempController::cpuPerfControllerArrivalHandler: boot_dvd_factor 0x00010000
+pci (build 21:02:10 Mar  6 2026), flags 0xc3008
+AppleEmbeddedPCIE::start this = <ptr>, _debugFlags = 0x80000001
+AppleS5L8940XI2CController::start: i2c1 this: <ptr> _i2cBaseAddress: <ptr>
+AppleS5L8940XI2CController::start: i2c2 this: <ptr> _i2cBaseAddress: <ptr>
+AppleS5L8940XI2CController::start: i2c0 this: <ptr> _i2cBaseAddress: <ptr>
+AppleM2ScalerCSCDriver[<ptr>]::start(provider <ptr>): Name scaler0 Lock <ptr>  max_msrs=7 start_number=0
+virtual bool AppleM2ScalerCSCDriver::start(IOService *) MSR Driver Waiting for IOSurfaceRoot
+AppleS5L8960XUSBPhy::start: hsic disabled
++ AVE: start (provider <ptr>)
++ AVE: compiled on Mar  6 2026 21:20:17
++ AVE: m_RegisterMemoryMapAVE[<ptr>]: v addr = <ptr> ph adr = 0x207cd0000
++ AVE: m_RegisterMemoryMapKF[<ptr>]: v addr = <ptr> ph adr = 0x207c80000
++ AVE: m_RegisterMemoryMapSVE[<ptr>]: v addr = <ptr> ph adr = 0x207cc0000
++ AVE: m_RegisterMemoryMapPMGR[<ptr>]: v addr = <ptr> ph adr = 0x20e088000
+virtual bool IOMobileFramebufferLegacy::start(IOService *)
+IOMFB: driver commit: 
+AppleS8000AES::start: registers at phys:0x0x20a108000/0x0x2102d0000 virt:0x<ptr>/0x0x4000 / 0x<ptr>/0x0x4000
+apfs_module_start:2590: load: com.apple.filesystems.apfs, v1934.142.1, apfs-1934.142.1, 2026/03/06
+com.apple.AppleFSCompressionTypeZlib kmod start
+apfs_sysctl_register:1451: done registering sysctls.
+com.apple.AppleFSCompressionTypeZlib load succeeded
+L2TP domain init
+L2TP domain init complete
+Load request for com.apple.nke.pptp failed: -603946991
+BSD root: md0, major 3, minor 0
+hfs: mounted SkyUpdate19H422.arm64CustomerRamDisk on device b(3, 0)
+virtual bool AppleM2ScalerCSCDriver::start(IOService *) DONE Waiting for IOSurfaceRoot
+void AppleM2ScalerCSCDriver::getPerfStatesByEDTValue(IOService *) mMaxPerfStateClock = 0
+WARNING: getDartPowerByEDTValue, Line=5271: Scaler DRIVER: EDT key direct-dart-power not found: EDT key manual-availability needed. Driver may fail.
+AppleM2ScalerCSCDriver[<ptr>]::start(provider <ptr>): Name scaler0 scalerId=0 start_number=0
+virtual bool AppleM2ScalerCSCHal::mapRegisterMemory(IOService *): Scaler 0 RegisterMemoryMap[<ptr>]: base=<ptr> physical address = 0x207900000 length = 16384

@@ -1,0 +1,15 @@
+#!/bin/zsh
+# usage: fastboot.sh "<grep-marker>" [timeout_s] [settle_s]
+ROOT="${0:A:h:h}"; source "$ROOT/scripts/common.sh"
+: "${LOG:=/tmp/eidolon.log}"
+MARK="${1:-BOOTDONExx}"; TMO="${2:-150}"; SETTLE="${3:-3}"
+export VMM_XNU_PANICTRAP=1 VMM_XNU_1CPU=1 VMM_XNU_KILLSENSOR=1 VMM_XNU_PROCS=1 VMM_XNU_FB=1 VMM_XNU_DISP=1 VMM_XNU_KLOG=1 VMM_XNU_BLOCKED=1 VMM_XNU_INJECT_PERSONA=1 VMM_XNU_CHGPROCCNTFIX=1 VMM_XNU_EXITREASON=1 VMM_XNU_REASONCAP=1 VMM_XNU_CMREPLY=1 VMM_AIC_TEST=1 VMM_XNU_SURFLOG=1 VMM_DISP_LOG=1 VMM_DISP_FORCE=1 VMM_CSBYPASS=1 VMM_SB_SCAN=1 VMM_SEP_BYPASS=1 VMM_AKS_KEYBAG_STUB=1 VMM_KB_SE_SKIP=1 VMM_CM_LEGACY=1 VMM_VTIMER_COMP=1 VMM_CSP_NULL=1 VMM_BKS_BYPASS=1 VMM_GPU_POLLBREAK=1 VMM_GS_SCALE=1 VMM_FBS_SCALE=1 VMM_BB_SCALE=1
+export VMM_XNU_VARDISK=$VARDISK VMM_XNU_BOOTARGS_EXTRA="serial=3" VMM_XNU_ROOTFS="$ROOTFS"
+: > "$LOG"
+$VMMBOOT -sample -xnu "$KC" >> "$LOG" 2>&1 &
+PID=$!
+for i in $(seq 1 $TMO); do
+  if grep -qa "$MARK" "$LOG" 2>/dev/null; then sleep "$SETTLE"; break; fi
+  sleep 1
+done
+kill -TERM $PID 2>/dev/null; sleep 1; kill -KILL $PID 2>/dev/null; wait $PID 2>/dev/null
